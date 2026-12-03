@@ -15,7 +15,7 @@ for f in os.listdir(I):
    else:l=h[11:]
   p='Oh %s, %s!'%(c['name'],M[c['mood']])
   if r:p+=' I remember '+', '.join(r)+'.'
-  while l and[w.lower()for w in W(p)]==[w.lower()for w in W(l)]:p+=' Indeed.'
+  if l and[w.lower()for w in W(p)]==[w.lower()for w in W(l)]:p+=' Indeed.'
   e=[];s=''
   for n in N(m):
    if len(s+n)>98:e+=[s];s=n
